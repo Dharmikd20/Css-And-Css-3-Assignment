@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Gallery</title>
+    <style>
+        body{
+            margin: 0;
+            justify-content: center;
+            align-items: center;
+            background-color: lightgray;
+        }
+
+        .gallery{
+            margin: 50px;
+            display: grid;
+            grid-template-columns: auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+
+        .gallery img{
+            width: 250px;
+            height: 150px;
+            border-radius: 8px;
+        }
+
+        @media(max-width:600px) {
+            .gallery{
+                grid-template-columns:repeat(2,1fr);
+               
+            } 
+            
+            .gallery img{
+                width: 130px;
+                height: 80px;
+                gap:5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery">
+        <img src="images/6-image1.webp" alt=" g wagon g63">
+        <img src="images/6-image2.jpg" alt="BMW M8">
+        <img src="images/6-image3.avif" alt="audi r8">
+        <img src="images/6-image4.jpg" alt="rolls royce rose noire droptail">
+        <img src="images/6-image5.webp" alt="bugatti chiron">
+        <img src="images/6-image6.webp" alt="Cadillac Escalade">
+
+    </div>
+</body>
+</html> 

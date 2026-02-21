@@ -1,0 +1,134 @@
+ que 1. Define responsive design and its importance in modern web development.
+
+ans=
+    Definition  :-
+
+        Responsive design is a web design approach in which a website automatically adapts its layout, content, and elements to fit different screen sizes and devices such as mobiles, tablets, laptops, and desktops.
+
+        It mainly uses flexible layouts, fluid images, and CSS media queries to adjust the design based on the screen width
+
+
+    Importance of Responsive Design in Modern Web Development:-
+
+        1. Mobile- friendly Experience
+            Most users browse the internet on mobile devices. Responsive design ensures the website looks good and works properly on small screens.
+
+
+        2. Better User Experience
+            Content is easy to read, buttons are clickable, and navigation is smooth without zooming or horizontal scrolling.
+
+        3. Future Device Compatibility
+            Responsive design helps websites adapt easily to new screen sizes and devices in the future.
+
+
+
+
+
+que 2. Explain the role of media queries in responsive design.
+
+    ans=
+
+        Media queries are a CSS feature used to apply different styles to a website based on the screen size, device type, or viewport characteristics (like width, height, or orientation).
+
+        They are the core tool that makes responsive design possible.
+
+        How Media Queries Work :-
+
+            Media queries check conditions such as:
+
+            Screen width (min-width / max-width)
+
+            Screen height
+
+            Device orientation (portrait / landscape)
+
+            Resolution
+
+            When the condition is true, the related CSS rules are applied.
+
+
+        Role of Media Queries:-
+            1.Adjust Layout for Different Screens
+                Media queries allow layouts to change, for example:
+
+                Single column on mobile,Two or three columns on tablets and desktops  
+
+            2.Control Design at Breakpoints
+                They help define breakpoints (like 600px, 768px, 1024px) where the layout changes for better readability and usability.
+
+            3.Improve Readability
+                Font sizes, line spacing, and padding can be adjusted to suit different screen sizes. 
+
+            4.Optimize Images & Content
+                Images can be resized or hidden on smaller screens to improve performance.  
+
+            5.Support Device Orientation
+                Media queries help change layouts when a device switches between portrait and landscape mode. 
+
+
+            example:-
+                        /* Mobile view */
+                        body {
+                        font-size: 14px;
+                        }
+
+                        /* Tablet and above */
+                        @media (min-width: 768px) {
+                        body {
+                            font-size: 18px;
+                        }
+                        }  
+
+
+
+
+
+
+ que 3. Describe how viewport settings affect mobile displays. 
+
+    ans=
+        The viewport is the visible area of a web page on a device screen.
+
+        Viewport settings (defined using the <meta name="viewport"> tag) control how a webpage is scaled and displayed on mobile devices.                     
+
+
+        Why Viewport Settings Are Important:-
+
+            By default, mobile browsers assume a webpage is designed for desktops. Without viewport settings, the page:
+
+            Appears zoomed out
+
+            Text becomes too small
+
+            Users must zoom and scroll horizontally
+
+            Viewport settings fix these problems.
+
+            Common Viewport meta Tag:-
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        How Viewport Settings Affect Mobile Displays :-       
+
+            1. width=device-width 
+
+                Sets the page width equal to the device’s screen width
+
+                Prevents desktop-style scaling on mobile devices
+
+            2.initial-scale=1.0 
+
+                Controls the zoom level when the page first loads
+
+                1.0 means no zoom (natural size)
+
+            3.Better Text Readability
+
+                Fonts display at proper sizes
+
+                No need for pinch-to-zoom
+
+            4.Improves Responsive Layouts
+
+                CSS media queries work correctly
+
+                Layouts adjust accurately to screen width        
